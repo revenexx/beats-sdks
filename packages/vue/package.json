@@ -55,8 +55,8 @@
     }
   },
   "devDependencies": {
-    "vue": "3.5.45",
-    "vue-router": "5.5.1"
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org",
