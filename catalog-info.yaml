@@ -21,6 +21,5 @@ spec:
   type: library
   lifecycle: experimental
   owner: group:default/product-engineering
-  system: revenue-cloud
   dependsOn:
     - component:default/beats
