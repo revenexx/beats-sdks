@@ -16,6 +16,12 @@ updates:
       # The types follow the lowest Node.js the packages support, not ahead of it.
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # tsup's declaration build (rollup-plugin-dts) needs the compiler API that
+      # TypeScript 7 no longer ships. Lift this once tsup supports it.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      # The range is the promise to Nuxt 3 and 4 projects; a bump drops Nuxt 3.
+      - dependency-name: "@nuxt/kit"
     groups:
       npm-security:
         applies-to: security-updates
